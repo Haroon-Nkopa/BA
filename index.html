@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B A Libala & Fipaza Attorneys | Expert High Court & Injury Litigation</title>
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <style>
+        /* CSS Root Custom Styles */
+        :root {
+            --primary: #062C24; /* Deep Emerald Corporate Green */
+            --primary-light: #0B463B;
+            --accent: #DFBA73; /* Premium Champagne Gold */
+            --accent-hover: #CBA55E;
+            --dark: #111615;
+            --light: #F7F9F8;
+            --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        h1, h2, h3, .logo-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Buttons & Actions */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.9rem 2.2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-size: 0.95rem;
+        }
+
+        .btn-gold {
+            background-color: var(--accent);
+            color: var(--primary);
+        }
+
+        .btn-gold:hover {
+            background-color: var(--accent-hover);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #ffffff;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background-color: rgba(223, 186, 115, 0.05);
+        }
+
+        /* Announcement Info Header Row */
+        .top-announcer {
+            background-color: var(--dark);
+            color: rgba(255,255,255,0.8);
+            font-size: 0.85rem;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid rgba(223, 186, 115, 0.15);
+        }
+
+        .top-announcer .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .announcer-tag {
+            background: rgba(223, 186, 115, 0.2);
+            color: var(--accent);
+            padding: 0.15rem 0.6rem;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        /* Sticky Main Header */
+        header {
+            background-color: rgba(6, 44, 36, 0.98);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.4rem 0;
+        }
+
+        .logo-font {
+            color: #ffffff;
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            line-height: 1.1;
+        }
+
+        .logo-font span {
+            color: var(--accent);
+            font-weight: 400;
+            font-size: 0.9rem;
+            display: block;
+            letter-spacing: 2px;
+            margin-top: 0.2rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: rgba(255,255,255,0.85);
+            text-decoration: none;
+            margin-left: 2.2rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Legal Presentation Layout */
+        .hero-banner {
+            background: linear-gradient(rgba(6, 44, 36, 0.88), rgba(17, 22, 21, 0.95)), url('https://unsplash.com') no-repeat center center/cover;
+            padding: 9rem 0 8rem 0;
+            color: #ffffff;
+        }
+
+        .hero-banner h1 {
+            font-size: 3.4rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            max-width: 850px;
+        }
+
+        .hero-banner h1 i {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--accent);
+            font-style: normal;
+        }
+
+        .hero-banner p {
+            font-size: 1.15rem;
+            max-width: 680px;
+            margin-bottom: 3rem;
+            color: rgba(255,255,255,0.75);
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        /* Generic Section Formatting */
+        section {
+            padding: 6rem 0;
+        }
+
+        .section-title {
+            margin-bottom: 4.5rem;
+            text-align: center;
+        }
+
+        .section-title h2 {
+            font-size: 2.4rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            color: #666;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        /* Law Grid Feature Cards */
+        .practice-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .practice-card {
+            background: #ffffff;
+            padding: 3rem 2rem;
+            border-radius: 4px;
+            border: 1px solid rgba(0,0,0,0.06);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .practice-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--accent);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+        }
+
+        .practice-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(6, 44, 36, 0.08);
+            border-color: transparent;
+        }
+
+        .practice-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .practice-card-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(6, 44, 36, 0.05);
+            color: var(--primary);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.8rem;
+            transition: var(--transition);
+        }
+
+        .practice-card:hover .practice-card-icon {
+            background: var(--primary);
+            color: var(--accent);
+        }
+
+        .practice-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .practice-card p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        /* Live Interactive Consultation Form Engine */
+        .interactive-panel {
+            background-color: var(--light);
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .booking-box {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 6px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            display: grid;
+            grid-template-columns: 1fr;
+            overflow: hidden;
+            border: 1px solid rgba(6, 44, 36, 0.1);
+        }
+
+        .booking-header {
+            background: var(--primary);
+            color: #ffffff;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .booking-header h3 {
+            font-size: 1.6rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .booking-form-body {
+            padding: 3rem 2.5rem;
+        }
+
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .input-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+
+        .input-group input, .input-group select {
+            width: 100%;
+            padding: 0.9rem;
+            border: 1px solid #D2DCDA;
+            border-radius: 4px;
+            background: #ffffff;
+            font-size: 0.95rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .input-group input:focus, .input-group select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(6, 44, 36, 0.1);
+        }
+
+        /* Success Message Container hook */
+        .submission-status {
+            display: none;
+                        background: #E8F5E9;
+            color: #2E7D32;
+            padding: 1.2rem;
+            border-radius: 4px;
+            margin-top: 1.5rem;
+            text-align: center;
+            font-weight: 600;
+            border: 1px solid #A5D6A7;
+        }
+
+        /* Communication Breakdown Hub */
+        .hub-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hub-info h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .hub-channel {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.2rem;
+            margin-bottom: 2rem;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .hub-channel-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(223, 186, 115, 0.15);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .hub-channel-text h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .hub-channel-text p {
+            color: #555;
+            font-size: 0.95rem;
+        }
+
+        /* Footer System with Harun Tech Attribution */
+        footer {
+            background-color: var(--dark);
+            color: rgba(255,255,255,0.65);
+            padding: 4rem 0 2rem 0;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--accent);
+        }
+
+        .footer-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-attribution {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        .footer-attribution a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-attribution a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Breakpoint Adaptors */
+        @media (max-width: 768px) {
+            .top-announcer, .nav-menu { display: none; }
+            .hero-banner h1 { font-size: 2.2rem; }
+            .form-row-2, .hub-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+            .footer-wrap { flex-direction: column; text-align: center; }
+            section { padding: 4rem 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Announcement Channel row -->
+    <div class="top-announcer">
+        <div class="container">
+            <div>
+                <i class="fa-solid fa-scale-unbalanced-flip" style="color: var(--accent);"></i> High Court Litigation Specialists
+            </div>
+            <div style="display: flex; gap: 1.5rem;">
+                <span><i class="fa-solid fa-phone"></i> Emergency Desk open until 22:00</span>
+                <span><i class="fa-solid fa-location-dot"></i> Lenasia South</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header Matrix -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo-font">
+                B A LIBALA & FIPAZA
+                <span>ATTORNEYS & LITIGATION SPECIALISTS</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#intake">Case Evaluation</a></li>
+                <li><a href="#contact">Contact Desk</a></li>
+                <li><a href="#intake" class="btn btn-gold" style="padding: 0.5rem 1.2rem; margin-left: 1.5rem; font-size: 0.85rem;">Submit Claim File</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Professional Hero Backdrop Section -->
+    <section class="hero-banner">
+        <div class="container">
+            <span class="announcer-tag" style="margin-bottom: 1.5rem; display: inline-block;">COMPREHENSIVE LEGAL SERVICES</span>
+            <h1>Formidable High Court Litigation & <i>Third-Party Claims</i></h1>
+            <p>Unwavering legal representation for Road Accident Fund (RAF) claims, severe medical negligence lawsuits, and family estate resolutions across the regional courts.</p>
+            <div class="hero-actions">
+                <a href="#intake" class="btn btn-gold">Request Case Review <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-outline">View Urgent Contact Channels</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Legal Competencies System Grid -->
+    <section id="expertise">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Practice Focus</h2>
+                <p>Strategic, highly determined approach dedicated to protecting human stakes in complex civil and criminal litigation environments.</p>
+            </div>
+            <div class="practice-grid">
+                <!-- Card 1 -->
+                <div class="practice-card">
+                    <div class="practice-card-icon"><i class="fa-solid fa-car-burst"></i></div>
+                    <h3>RAF Claims</h3>
+                    <p>Securing maximum structural financial restitution and medical claim funding setup files following severe motor vehicle accidents.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="practice-card">
+                    <div class="practice-card-icon"><i class="fa-solid fa-house-medical-crack"></i></div>
+                    <h3>Medical Negligence</h3>
+                    <p>Demanding explicit accountability and compensation files against public healthcare systems or private practitioners for clinical failures.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="practice-card">
+                    <div class="practice-card-icon"><i class="fa-solid fa-gavel"></i></div>
+                    <h3>High Court Litigation</h3>
+                    <p>Providing aggressive motion argument structures and defense pathways directly before state and regional supreme high courts.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="practice-card">
+                    <div class="practice-card-icon"><i class="fa-solid fa-people-roof"></i></div>
+                    <h3>Family & Estate Law</h3>
+                    <p>Compassionate, structurally rigorous administrative guidance navigating sensitive divorce claims, child custody files, and estate distribution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Client Case Intake Engine -->
+    <section id="intake" class="interactive-panel">
+        <div class="container">
+            <div class="section-title">
+                <h2>Preliminary Case Intake</h2>
+                <p>Briefly detail your matter below to dispatch a priority alert block directly into our legal support analysis system queue.</p>
+            </div>
+            
+            <div class="booking-box">
+                <div class="booking-header">
+                    <h3>Secure Case Assessment</h3>
+                    <p>All transmitted information is immediately subjected to absolute legal practitioner-client confidentiality privileges.</p>
+                </div>
+                <form class="booking-form-body" id="caseForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-row-2">
+                        <div class="input-group">
+                            <label for="clientName">Full Name & Surname</label>
+                            <input type="text" id="clientName" required placeholder="e.g. Thabo Khumalo">
+                        </div>
+                        <div class="input-group">
+                            <label for="clientPhone">Active Contact Mobile</label>
+                            <input type="tel" id="clientPhone" required placeholder="e.g. 078 531 1432">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row-2">
+                        <div class="input-group">
+                            <label for="claimType">Primary Litigation Category</label>
+                            <select id="claimType" required>
+                                <option value="">-- Select Your Legal Issue --</option>
+                                <option value="raf">Road Accident Fund (RAF) Claim</option>
+                                <option value="medical">Medical Malpractice / Negligence</option>
+                                <option value="court">High Court / Criminal Defense Appearance</option>
+                                <option value="family">Divorce or Deceased Estate Administration</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="urgency">Matter Urgency Timeline</label>
+                            <select id="urgency" required>
+                                <option value="normal">Standard Consultation Review</option>
+                                <option value="high">Urgent Court/Bail Motion Pending</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center; font-size: 1.05rem;">
+                        <i class="fa-solid fa-shield-halved"></i> Transmit Secure Claim File
+                    </button>
+
+                    <div class="submission-status" id="successBlock">
+                                                <i class="fa-solid fa-circle-check"></i> Intake file received! A legal analyst will contact your mobile within the next consultation block window.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direct Communications Hub Layout -->
+    <section id="contact">
+        <div class="container">
+            <div class="hub-grid">
+                <div class="hub-info">
+                    <h3>Connect With Our Litigation Desks</h3>
+                    <p style="color: #555; margin-bottom: 2rem;">If your matter involves an active law enforcement hold or an immediate filing deadline, do not wait for an email response. Dial our direct practitioners immediately.</p>
+                    
+                    <a href="mailto:Libalafipaza@gmail.com" class="hub-channel">
+                        <div class="hub-channel-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="hub-channel-text">
+                            <h4>Direct Email Registry</h4>
+                            <p>Libalafipaza@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <a href="tel:+27785311432" class="hub-channel">
+                        <div class="hub-channel-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                        <div class="hub-channel-text">
+                            <h4>Primary Service Line (Mobile)</h4>
+                            <p>078 531 1432</p>
+                        </div>
+                    </a>
+
+                    <a href="tel:+27710527806" class="hub-channel">
+                        <div class="hub-channel-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <div class="hub-channel-text">
+                            <h4>Alternative Emergency Desk</h4>
+                            <p>071 052 7806</p>
+                        </div>
+                    </a>
+                </div>
+
+                <div style="background: var(--primary); padding: 3rem; border-radius: 6px; color: #ffffff;">
+                    <h4 style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--accent); margin-bottom: 1rem;">Office Consultation Hours</h4>
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: 2rem;">Our administrative advisory desk reviews files seven days a week to accommodate busy corporate and professional scheduling needs.</p>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                        <li style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                            <span>Monday – Friday</span><strong>07:30 – 22:00</strong>
+                        </li>
+                        <li style="display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                            <span>Saturdays</span><strong>07:30 – 22:00</strong>
+                        </li>
+                        <li style="display: flex; justify-content: space-between; padding-bottom: 0.5rem;">
+                            <span>Sundays & Holidays</span><strong>07:30 – 22:00</strong>
+                        </li>
+                    </ul>
+                    <p style="margin-top: 2rem; font-size: 0.8rem; color: var(--accent);"><i class="fa-solid fa-location-dot"></i> 22 Outeniqua Pl, Lenasia South, South Africa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer System -->
+    <footer>
+        <div class="container">
+            <div class="footer-wrap">
+                <div class="logo-font" style="font-size: 1.2rem;">
+                    B A LIBALA & FIPAZA
+                    <span style="font-size: 0.75rem; letter-spacing: 1px;">LAW SERVICE PLATFORMS &copy; 2026</span>
+                </div>
+                <div style="font-size: 0.8rem; color: rgba(255,255,255,0.4); max-width: 400px; text-align: right;">
+                    Disclaimer: Submission of preliminary intake forms does not implicitly construct a binding attorney-client relationship until formal mandates are signed.
+                </div>
+            </div>
+            <div class="footer-attribution">
+                Website built by <a href="https://haruntech.online" target="_blank">Harun Tech</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS Core Form Logic Hooks -->
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const statusBlock = document.getElementById('successBlock');
+            statusBlock.style.display = 'block';
+            
+            document.getElementById('clientName').value = '';
+            document.getElementById('clientPhone').value = '';
+            document.getElementById('claimType').value = '';
+            document.getElementById('urgency').value = 'normal';
+            
+            setTimeout(() => {
+                statusBlock.style.opacity = '0';
+                setTimeout(() => {
+                    statusBlock.style.display = 'none';
+                    statusBlock.style.opacity = '1';
+                }, 400);
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
+
+
+            
